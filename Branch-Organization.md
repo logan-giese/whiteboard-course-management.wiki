@@ -6,4 +6,8 @@
 ### Merge/pull request flow:
 **feature branch** _--(merged when finished)-->_ **dev** _--(merged when a release is complete)-->_ **main**
 
+### When you want to make a new feature:
+Please switch to the **dev** branch first, then create a **feature branch** from there.  When you're done developing on the feature branch, create a pull request to merge from the **feature branch** back to **dev**.
+
+
 Questions or suggestions to change this process are always welcome.
